@@ -1,0 +1,35 @@
+# car.mtl - Material definitions for car.obj
+
+newmtl body
+Ka 0.1 0.1 0.1
+Kd 0.08 0.38 0.88
+Ks 0.6 0.6 0.6
+Ns 80.0
+map_Kd car_body.png
+
+newmtl roof
+Ka 0.1 0.1 0.1
+Kd 0.05 0.25 0.60
+Ks 0.5 0.5 0.5
+Ns 60.0
+map_Kd car_body.png
+
+newmtl glass
+Ka 0.0 0.0 0.1
+Kd 0.5 0.82 1.0
+Ks 0.9 0.9 0.9
+Ns 120.0
+d 0.45
+
+newmtl wheel
+Ka 0.05 0.05 0.05
+Kd 0.12 0.12 0.12
+Ks 0.3 0.3 0.3
+Ns 30.0
+map_Kd car_wheel.png
+
+newmtl headlight
+Ka 1.0 0.95 0.5
+Kd 1.0 0.95 0.5
+Ks 1.0 1.0 1.0
+Ns 200.0
